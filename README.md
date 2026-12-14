@@ -36,7 +36,7 @@ See License.txt  (CC Attribution)
 - the black and red lines are the ones to be laser cut. red = 3mm plywood cuts. black = 6mm plywood cuts.
 - I gave Gemini the internal box dimensions and asked for advice on the sound hole diameter and placement (i.e. Helmholtz frequency).
   Several small holes of same area as a large hole also work. If the sound feels 'choked' or dead, adding another hole is always an option.
-  The one in the drawing worked well for me.
+  The one in the drawing worked well for me. It is pill-shaped rather than a round hole: because the laptop cajon is a bit flat; also aesthetics :).
 
 Boxes.py
 - boxes.py was used to design the basic "A box" (https://boxes.hackerspace-bamberg.de/)

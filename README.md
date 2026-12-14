@@ -8,8 +8,7 @@ SVG for laser cutting 350mm x 250mm x 100mm minicajon
   I will remove them.
 
 # LICENSE
-See License.txt
-Attribution: https://github.com/curlew-knotwork
+See License.txt  (CC Attribution)
 
 # STATUS
 - Status = work in progress (18.12.2025)

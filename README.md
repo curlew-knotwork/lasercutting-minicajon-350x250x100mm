@@ -11,7 +11,7 @@ SVG for laser cutting 350mm x 250mm x 100mm minicajon
 See License.txt  (CC Attribution)
 
 # STATUS
-- Status = work in progress (18.12.2025)
+- Status = two different variants were made using Helsinki Oodi libary's industrial lasercutter.
 
 # NOTES (Not necessarily in order)
 - 6mm thick plywood bottom and sides
